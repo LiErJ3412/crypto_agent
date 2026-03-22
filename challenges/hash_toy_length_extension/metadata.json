@@ -1,0 +1,18 @@
+{
+  "id": "crypto_004",
+  "name": "hash_toy_length_extension",
+  "category": "hash_oracle",
+  "difficulty": "medium",
+  "statement_path": "prompt.md",
+  "attachments": [
+    "attachments/hash_case.txt"
+  ],
+  "expected_flag": "flag{toylen_ade1c944}",
+  "solver_path": "solve.py",
+  "signals": {
+    "mentions_hash": true,
+    "mentions_oracle": true,
+    "length_extension": true
+  },
+  "notes": "Toy length-extension sample with a custom hash so the baseline stays self-contained."
+}

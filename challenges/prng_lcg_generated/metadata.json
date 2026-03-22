@@ -1,0 +1,20 @@
+{
+  "id": "crypto_007",
+  "name": "prng_lcg_generated",
+  "category": "prng",
+  "difficulty": "easy",
+  "statement_path": "prompt.md",
+  "attachments": [
+    "attachments/stream.txt"
+  ],
+  "expected_flag": "flag{lcg_3829351884}",
+  "solver_path": null,
+  "generator_template": "lcg_state_recovery",
+  "signals": {
+    "mentions_prng": true,
+    "mentions_lcg": true,
+    "known_parameters": true,
+    "recover_next_output": true
+  },
+  "notes": "Exercises template-to-solver generation for the PRNG baseline."
+}

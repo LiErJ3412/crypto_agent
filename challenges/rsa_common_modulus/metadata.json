@@ -1,0 +1,19 @@
+{
+  "id": "crypto_001",
+  "name": "rsa_common_modulus",
+  "category": "rsa",
+  "difficulty": "easy",
+  "statement_path": "prompt.md",
+  "attachments": [
+    "attachments/output.txt"
+  ],
+  "expected_flag": "flag{common_modulus}",
+  "solver_path": "solve.py",
+  "signals": {
+    "mentions_rsa": true,
+    "mentions_common_modulus": true,
+    "has_large_integers": true,
+    "has_two_exponents": true
+  },
+  "notes": "Baseline sample for common modulus recovery."
+}

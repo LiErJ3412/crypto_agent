@@ -1,0 +1,17 @@
+{
+  "id": "crypto_005",
+  "name": "lattice_small_root_toy",
+  "category": "lattice",
+  "difficulty": "medium",
+  "statement_path": "prompt.md",
+  "attachments": [
+    "attachments/params.txt"
+  ],
+  "expected_flag": "flag{small_root_73}",
+  "solver_path": "solve.py",
+  "signals": {
+    "mentions_lattice": true,
+    "partial_leak": true
+  },
+  "notes": "Toy sample that mimics a small-root setup while remaining brute-force solvable."
+}

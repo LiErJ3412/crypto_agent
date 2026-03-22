@@ -1,0 +1,9 @@
+{
+  "classifier_backend": "rule_based",
+  "run_timeout_seconds": 10,
+  "max_repair_attempts": 0,
+  "outputs_dir": "outputs",
+  "generated_solvers_dir": "outputs/generated_solvers",
+  "template_library_path": "templates/library.json",
+  "max_templates_per_category": 2
+}

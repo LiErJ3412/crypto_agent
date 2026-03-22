@@ -1,0 +1,16 @@
+{
+  "id": "crypto_003",
+  "name": "modular_crt_rebuild",
+  "category": "modular_eq",
+  "difficulty": "easy",
+  "statement_path": "prompt.md",
+  "attachments": [],
+  "expected_flag": "flag{crt_424242}",
+  "solver_path": "solve.py",
+  "signals": {
+    "mentions_crt": true,
+    "has_multiple_moduli": true,
+    "pairwise_coprime_moduli": true
+  },
+  "notes": "Baseline sample for CRT reconstruction."
+}

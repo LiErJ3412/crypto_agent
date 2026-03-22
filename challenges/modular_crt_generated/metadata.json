@@ -1,0 +1,19 @@
+{
+  "id": "crypto_008",
+  "name": "modular_crt_generated",
+  "category": "modular_eq",
+  "difficulty": "easy",
+  "statement_path": "prompt.md",
+  "attachments": [
+    "attachments/congruences.txt"
+  ],
+  "expected_flag": "flag{crt_987654}",
+  "solver_path": null,
+  "generator_template": "crt_reconstruction",
+  "signals": {
+    "mentions_crt": true,
+    "has_multiple_moduli": true,
+    "pairwise_coprime_moduli": true
+  },
+  "notes": "Exercises template-to-solver generation for the CRT baseline."
+}

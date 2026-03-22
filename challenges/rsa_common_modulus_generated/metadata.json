@@ -1,0 +1,20 @@
+{
+  "id": "crypto_006",
+  "name": "rsa_common_modulus_generated",
+  "category": "rsa",
+  "difficulty": "easy",
+  "statement_path": "prompt.md",
+  "attachments": [
+    "attachments/output.txt"
+  ],
+  "expected_flag": "flag{generated_common_modulus}",
+  "solver_path": null,
+  "generator_template": "common_modulus",
+  "signals": {
+    "mentions_rsa": true,
+    "mentions_common_modulus": true,
+    "has_large_integers": true,
+    "has_two_exponents": true
+  },
+  "notes": "Exercises template-to-solver generation for the RSA baseline."
+}

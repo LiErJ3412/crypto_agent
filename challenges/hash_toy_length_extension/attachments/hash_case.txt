@@ -1,0 +1,7 @@
+initial_state = 0x12345678
+constant = 0x9e3779b9
+block_size = 4
+secret_length = 6
+message = user=guest
+append = |admin=1
+observed_digest = a34a5f1f

@@ -1,0 +1,104 @@
+{
+  "rsa": [
+    {
+      "name": "common_modulus",
+      "applicability": "Two ciphertexts share N and the public exponents are coprime.",
+      "signals": [
+        "mentions common modulus",
+        "same N reused",
+        "two exponents and two ciphertexts"
+      ],
+      "tools": [
+        "extended_gcd",
+        "mod_inverse"
+      ],
+      "script_outline": "Use Bezout coefficients over e1 and e2, combine c1 and c2 modulo N, convert integer to bytes.",
+      "failure_modes": [
+        "exponents are not coprime",
+        "ciphertexts do not share the same modulus",
+        "message decoding assumptions are wrong"
+      ]
+    }
+  ],
+  "prng": [
+    {
+      "name": "lcg_state_recovery",
+      "applicability": "Outputs come from a linear congruential generator with known parameters.",
+      "signals": [
+        "mentions lcg",
+        "state transitions look linear",
+        "recover next output"
+      ],
+      "tools": [
+        "modular arithmetic"
+      ],
+      "script_outline": "Infer next state using x_{n+1} = a*x_n + c mod m and derive the requested output.",
+      "failure_modes": [
+        "wrong generator constants",
+        "truncated outputs",
+        "state does not equal emitted value"
+      ]
+    }
+  ],
+  "modular_eq": [
+    {
+      "name": "crt_reconstruction",
+      "applicability": "A hidden integer is given modulo several pairwise coprime bases.",
+      "signals": [
+        "multiple congruences",
+        "mentions CRT",
+        "pairwise coprime moduli"
+      ],
+      "tools": [
+        "chinese_remainder_theorem"
+      ],
+      "script_outline": "Combine the congruences with CRT, then format the recovered integer into the flag.",
+      "failure_modes": [
+        "moduli are not coprime",
+        "target number exceeds the intended range",
+        "flag formatting is incorrect"
+      ]
+    }
+  ],
+  "hash_oracle": [
+    {
+      "name": "length_extension_probe",
+      "applicability": "MAC is built as hash(secret || message) with a Merkle-Damgard hash.",
+      "signals": [
+        "known digest of secret-prefix MAC",
+        "append attacker-controlled data",
+        "server verifies forged token"
+      ],
+      "tools": [
+        "hash state injection"
+      ],
+      "script_outline": "Guess secret length, reconstruct padding, continue hashing from the observed digest.",
+      "failure_modes": [
+        "secret length guess is wrong",
+        "hash function is not vulnerable",
+        "encoding and padding mismatch"
+      ]
+    }
+  ],
+  "lattice": [
+    {
+      "name": "small_root_recovery",
+      "applicability": "A hidden value is constrained by a polynomial relation with a small root.",
+      "signals": [
+        "small unknown",
+        "partial leak",
+        "mentions coppersmith or lattice"
+      ],
+      "tools": [
+        "sage",
+        "lattice_reduction"
+      ],
+      "script_outline": "Translate the leak into a polynomial and solve with a small-root or lattice method.",
+      "failure_modes": [
+        "bounds are too weak",
+        "polynomial model is wrong",
+        "Sage environment missing"
+      ]
+    }
+  ]
+}

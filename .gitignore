@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+outputs/generated_solvers/*.py
+outputs/runs/*.json
+outputs/reports/*.json

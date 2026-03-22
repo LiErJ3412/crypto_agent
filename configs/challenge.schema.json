@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Challenge Metadata",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "category",
+    "statement_path",
+    "attachments",
+    "expected_flag",
+    "signals"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "difficulty": {
+      "type": "string"
+    },
+    "statement_path": {
+      "type": "string"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expected_flag": {
+      "type": "string"
+    },
+    "solver_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "generator_template": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "signals": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

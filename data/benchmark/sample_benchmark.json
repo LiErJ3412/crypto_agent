@@ -1,0 +1,14 @@
+{
+  "name": "sample-crypto-benchmark",
+  "description": "Eight small, reproducible crypto challenges covering checked-in and generated solver paths.",
+  "challenge_roots": [
+    "challenges/rsa_common_modulus",
+    "challenges/prng_lcg_recovery",
+    "challenges/modular_crt_rebuild",
+    "challenges/hash_toy_length_extension",
+    "challenges/lattice_small_root_toy",
+    "challenges/rsa_common_modulus_generated",
+    "challenges/prng_lcg_generated",
+    "challenges/modular_crt_generated"
+  ]
+}
