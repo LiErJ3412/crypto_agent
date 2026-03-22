@@ -18,6 +18,44 @@
         "ciphertexts do not share the same modulus",
         "message decoding assumptions are wrong"
       ]
+    },
+    {
+      "name": "low_exponent_integer_root",
+      "applicability": "The ciphertext is a small exact e-th power or the plaintext is small enough that modular wraparound does not occur.",
+      "signals": [
+        "mentions small exponent",
+        "e is 3 or 5",
+        "direct integer root or exact power recovery"
+      ],
+      "tools": [
+        "integer_nth_root",
+        "long_to_bytes"
+      ],
+      "script_outline": "Parse c and e, compute the exact integer e-th root, verify the root, and decode the recovered integer as bytes.",
+      "failure_modes": [
+        "ciphertext is not a perfect power",
+        "the modulus wraps the plaintext",
+        "byte decoding assumptions are wrong"
+      ]
+    },
+    {
+      "name": "broadcast_attack",
+      "applicability": "The same plaintext is encrypted under multiple pairwise coprime moduli with the same small public exponent.",
+      "signals": [
+        "mentions broadcast",
+        "same message under several moduli",
+        "small public exponent"
+      ],
+      "tools": [
+        "crt",
+        "integer_nth_root"
+      ],
+      "script_outline": "Combine the ciphertexts with CRT, recover the exact e-th power over the integers, and convert the root to bytes.",
+      "failure_modes": [
+        "moduli are not pairwise coprime",
+        "not enough ciphertexts are available",
+        "the message is not small enough for the broadcast attack"
+      ]
     }
   ],
   "prng": [

@@ -1,0 +1,18 @@
+{
+  "id": "domestic_002",
+  "name": "newstar2024_xor_hint_rsa",
+  "category": "rsa",
+  "difficulty": "easy",
+  "statement_path": "prompt.md",
+  "attachments": [
+    "attachments/instance.txt"
+  ],
+  "expected_flag": "flag{*****}",
+  "solver_path": "solve.py",
+  "signals": {
+    "mentions_rsa": true,
+    "xor_hint": true,
+    "factorization": true
+  },
+  "notes": "Derived from raw corpus file `ctfcrypto国内_small/NewStarCTF2024/这是几次方？ 疑惑.py` (challenge source)."
+}

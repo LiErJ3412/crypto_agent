@@ -27,6 +27,8 @@ python scripts/inspect_challenge.py --challenge challenges/rsa_common_modulus
 python scripts/run_single.py --challenge challenges/rsa_common_modulus
 python scripts/run_benchmark.py --benchmark data/benchmark/sample_benchmark.json
 python scripts/summarize_results.py
+python scripts/catalog_domestic_sources.py
+python scripts/run_benchmark.py --benchmark data/benchmark/domestic_small_benchmark.json
 ```
 
 Each run writes a structured JSON log into `outputs/runs/`.
@@ -34,6 +36,29 @@ Benchmark runs also write a report into `outputs/reports/`.
 Generated solver scripts are emitted into `outputs/generated_solvers/`.
 
 `inspect_challenge.py` lets you see the normalized signals, category ranking, retrieved templates, and plan without executing a solver.
+
+## Domestic Corpus
+
+The raw corpus under `ctfcrypto国内_small/` is treated as source material rather than direct benchmark input.
+
+```bash
+python scripts/catalog_domestic_sources.py
+```
+
+That command produces:
+
+- `data/processed/domestic_small_catalog.json`
+- `data/processed/domestic_small_normalization_queue.json`
+- `data/processed/domestic_small_template_seed_queue.json`
+
+The catalog separates likely challenge sources from solver-like references so we can feed benchmark normalization and template expansion independently.
+
+## Domestic Benchmark
+
+The first domestic benchmark slice lives in `data/benchmark/domestic_small_benchmark.json` and currently includes two immediately runnable seeds:
+
+- `challenges/nssctfround15_ezrsa_cube_root`
+- `challenges/newstar2024_xor_hint_rsa`
 
 ## Next Steps
 

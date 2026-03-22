@@ -6,6 +6,8 @@
 - expand classifier signals and confidence calibration further with failure-driven tuning
 - expand template-to-script generation beyond the current supported baseline templates
 - replace the mock backend with a real LLM-assisted classification and planning interface
+- normalize the top domestic corpus candidates into benchmark-ready challenge folders
+- mine the domestic solver-reference queue into reusable attack templates
 
 ## Phase 3
 

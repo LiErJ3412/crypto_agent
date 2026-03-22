@@ -1,0 +1,8 @@
+{
+  "name": "domestic-small-benchmark",
+  "description": "Two immediately runnable domestic crypto normalization seeds from the raw corpus.",
+  "challenge_roots": [
+    "challenges/nssctfround15_ezrsa_cube_root",
+    "challenges/newstar2024_xor_hint_rsa"
+  ]
+}

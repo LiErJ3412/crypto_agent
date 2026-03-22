@@ -1,0 +1,83 @@
+[
+  {
+    "id": "nssctfround15/EzRSA.py",
+    "competition": "nssctfround15",
+    "name": "EzRSA",
+    "primary_category": "rsa",
+    "source_role": "solver_reference",
+    "priority_score": 73,
+    "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround15\\EzRSA.py"
+  },
+  {
+    "id": "NewStarCTF2024/不用谢喵.py",
+    "competition": "NewStarCTF2024",
+    "name": "不用谢喵",
+    "primary_category": "prng",
+    "source_role": "solver_reference",
+    "priority_score": 70,
+    "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\不用谢喵.py"
+  },
+  {
+    "id": "QWB2024offline/fak1.sage",
+    "competition": "QWB2024offline",
+    "name": "fak1",
+    "primary_category": "prng",
+    "source_role": "solver_reference",
+    "priority_score": 70,
+    "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\fak1.sage"
+  },
+  {
+    "id": "WDB2022/WDB2024offline.py",
+    "competition": "WDB2022",
+    "name": "WDB2024offline",
+    "primary_category": "prng",
+    "source_role": "solver_reference",
+    "priority_score": 70,
+    "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\WDB2022\\WDB2024offline.py"
+  },
+  {
+    "id": "NewStarCTF2022/keyExchange.py",
+    "competition": "NewStarCTF2022",
+    "name": "keyExchange",
+    "primary_category": "hash_oracle",
+    "source_role": "solver_reference",
+    "priority_score": 68,
+    "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\keyExchange.py"
+  },
+  {
+    "id": "NewStarCTF2022/flip-flop.py",
+    "competition": "NewStarCTF2022",
+    "name": "flip-flop",
+    "primary_category": "prng",
+    "source_role": "solver_reference",
+    "priority_score": 40,
+    "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\flip-flop.py"
+  },
+  {
+    "id": "QWB2024offline/f2ke.py",
+    "competition": "QWB2024offline",
+    "name": "f2ke",
+    "primary_category": "prng",
+    "source_role": "solver_reference",
+    "priority_score": 25,
+    "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\f2ke.py"
+  },
+  {
+    "id": "ciscn2024/fffffhash.py",
+    "competition": "ciscn2024",
+    "name": "fffffhash",
+    "primary_category": "lattice",
+    "source_role": "solver_reference",
+    "priority_score": 25,
+    "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\fffffhash.py"
+  },
+  {
+    "id": "nssctfround11/MyGame.py",
+    "competition": "nssctfround11",
+    "name": "MyGame",
+    "primary_category": "prng",
+    "source_role": "solver_reference",
+    "priority_score": 25,
+    "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\MyGame.py"
+  }
+]

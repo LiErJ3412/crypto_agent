@@ -1,0 +1,2765 @@
+{
+  "corpus_root": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small",
+  "total_entries": 69,
+  "by_category": {
+    "prng": 28,
+    "lattice": 3,
+    "hash_oracle": 10,
+    "symmetric": 7,
+    "modular_eq": 3,
+    "rsa": 7,
+    "other": 11
+  },
+  "by_readiness": {
+    "generator_with_artifact": 3,
+    "interactive": 5,
+    "needs_secret_stub": 34,
+    "self_contained": 15,
+    "manual_review": 11,
+    "empty": 1
+  },
+  "by_competition": {
+    "ciscn2024": 4,
+    "NewStarCTF2022": 4,
+    "NewStarCTF2023": 19,
+    "NewStarCTF2024": 4,
+    "nssctf3rd": 3,
+    "nssctfround11": 6,
+    "nssctfround15": 2,
+    "nssctfround16": 2,
+    "nssctfround17": 3,
+    "nssctfround18": 4,
+    "nssctfround19": 3,
+    "QWB2022": 2,
+    "QWB2023": 3,
+    "QWB2024offline": 6,
+    "WDB2022": 3,
+    "西湖论剑2025": 1
+  },
+  "by_source_role": {
+    "generator": 4,
+    "solver_reference": 9,
+    "challenge_source": 34,
+    "unknown": 21,
+    "interactive_service": 1
+  },
+  "ready_candidates": [
+    "ciscn2024/babypqc.py",
+    "ciscn2024/rasnd.py",
+    "NewStarCTF2022/keyExchange.py",
+    "NewStarCTF2023/halfcandecode.py",
+    "NewStarCTF2023/last_signin.py",
+    "NewStarCTF2024/Since you konw something.py",
+    "NewStarCTF2024/不用谢喵.py",
+    "NewStarCTF2024/茶里茶气.py",
+    "NewStarCTF2024/这是几次方？ 疑惑.py",
+    "nssctfround11/NTR.py",
+    "nssctfround15/EzRSA.py",
+    "nssctfround15/LatticeLCG.py",
+    "nssctfround16/pr.py",
+    "QWB2022/myJWT.java",
+    "QWB2023/discrete_log.py",
+    "QWB2024offline/fak1.sage",
+    "WDB2022/crypto405.py",
+    "WDB2022/WDB2024offline.py"
+  ],
+  "normalization_queue": [
+    {
+      "id": "QWB2023/discrete_log.py",
+      "competition": "QWB2023",
+      "name": "discrete_log",
+      "primary_category": "modular_eq",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 78,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2023\\discrete_log.py"
+    },
+    {
+      "id": "nssctfround15/EzRSA.py",
+      "competition": "nssctfround15",
+      "name": "EzRSA",
+      "primary_category": "rsa",
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 73,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround15\\EzRSA.py"
+    },
+    {
+      "id": "NewStarCTF2024/不用谢喵.py",
+      "competition": "NewStarCTF2024",
+      "name": "不用谢喵",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\不用谢喵.py"
+    },
+    {
+      "id": "QWB2024offline/fak1.sage",
+      "competition": "QWB2024offline",
+      "name": "fak1",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\fak1.sage"
+    },
+    {
+      "id": "WDB2022/WDB2024offline.py",
+      "competition": "WDB2022",
+      "name": "WDB2024offline",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\WDB2022\\WDB2024offline.py"
+    },
+    {
+      "id": "WDB2022/crypto405.py",
+      "competition": "WDB2022",
+      "name": "crypto405",
+      "primary_category": "prng",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\WDB2022\\crypto405.py"
+    },
+    {
+      "id": "ciscn2024/rasnd.py",
+      "competition": "ciscn2024",
+      "name": "rasnd",
+      "primary_category": "prng",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\rasnd.py"
+    },
+    {
+      "id": "nssctfround15/LatticeLCG.py",
+      "competition": "nssctfround15",
+      "name": "LatticeLCG",
+      "primary_category": "prng",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround15\\LatticeLCG.py"
+    },
+    {
+      "id": "nssctfround16/pr.py",
+      "competition": "nssctfround16",
+      "name": "pr",
+      "primary_category": "prng",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround16\\pr.py"
+    },
+    {
+      "id": "NewStarCTF2022/keyExchange.py",
+      "competition": "NewStarCTF2022",
+      "name": "keyExchange",
+      "primary_category": "hash_oracle",
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 68,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\keyExchange.py"
+    },
+    {
+      "id": "QWB2022/myJWT.java",
+      "competition": "QWB2022",
+      "name": "myJWT",
+      "primary_category": "hash_oracle",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 68,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2022\\myJWT.java"
+    },
+    {
+      "id": "ciscn2024/babypqc.py",
+      "competition": "ciscn2024",
+      "name": "babypqc",
+      "primary_category": "prng",
+      "source_role": "generator",
+      "readiness": "generator_with_artifact",
+      "priority_score": 68,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\babypqc.py"
+    },
+    {
+      "id": "nssctfround11/NTR.py",
+      "competition": "nssctfround11",
+      "name": "NTR",
+      "primary_category": "prng",
+      "source_role": "generator",
+      "readiness": "generator_with_artifact",
+      "priority_score": 68,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\NTR.py"
+    },
+    {
+      "id": "NewStarCTF2024/Since you konw something.py",
+      "competition": "NewStarCTF2024",
+      "name": "Since you konw something",
+      "primary_category": "symmetric",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 66,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\Since you konw something.py"
+    },
+    {
+      "id": "NewStarCTF2023/last_signin.py",
+      "competition": "NewStarCTF2023",
+      "name": "last_signin",
+      "primary_category": "hash_oracle",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 65,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\last_signin.py"
+    },
+    {
+      "id": "NewStarCTF2023/halfcandecode.py",
+      "competition": "NewStarCTF2023",
+      "name": "halfcandecode",
+      "primary_category": "hash_oracle",
+      "source_role": "generator",
+      "readiness": "generator_with_artifact",
+      "priority_score": 63,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\halfcandecode.py"
+    },
+    {
+      "id": "NewStarCTF2024/茶里茶气.py",
+      "competition": "NewStarCTF2024",
+      "name": "茶里茶气",
+      "primary_category": "other",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 61,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\茶里茶气.py"
+    },
+    {
+      "id": "NewStarCTF2024/这是几次方？ 疑惑.py",
+      "competition": "NewStarCTF2024",
+      "name": "这是几次方？ 疑惑",
+      "primary_category": "other",
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 58,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\这是几次方？ 疑惑.py"
+    },
+    {
+      "id": "NewStarCTF2022/Prof. Shamir's Secret.py",
+      "competition": "NewStarCTF2022",
+      "name": "Prof. Shamir's Secret",
+      "primary_category": "modular_eq",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 40,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\Prof. Shamir's Secret.py"
+    },
+    {
+      "id": "NewStarCTF2022/flip-flop.py",
+      "competition": "NewStarCTF2022",
+      "name": "flip-flop",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "readiness": "manual_review",
+      "priority_score": 40,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\flip-flop.py"
+    },
+    {
+      "id": "QWB2022/Factor.py",
+      "competition": "QWB2022",
+      "name": "Factor",
+      "primary_category": "prng",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 40,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2022\\Factor.py"
+    },
+    {
+      "id": "NewStarCTF2022/One Time Pad.py",
+      "competition": "NewStarCTF2022",
+      "name": "One Time Pad",
+      "primary_category": "symmetric",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 36,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\One Time Pad.py"
+    },
+    {
+      "id": "NewStarCTF2023/error.py",
+      "competition": "NewStarCTF2023",
+      "name": "error",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\error.py"
+    },
+    {
+      "id": "QWB2023/guess_game.py",
+      "competition": "QWB2023",
+      "name": "guess_game",
+      "primary_category": "prng",
+      "source_role": "generator",
+      "readiness": "interactive",
+      "priority_score": 33,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2023\\guess_game.py"
+    },
+    {
+      "id": "QWB2023/not_only_rsa.py",
+      "competition": "QWB2023",
+      "name": "not_only_rsa",
+      "primary_category": "rsa",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2023\\not_only_rsa.py"
+    },
+    {
+      "id": "QWB2024offline/b1ock.py",
+      "competition": "QWB2024offline",
+      "name": "b1ock",
+      "primary_category": "symmetric",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 33,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\b1ock.py"
+    },
+    {
+      "id": "QWB2024offline/bl0ck.py",
+      "competition": "QWB2024offline",
+      "name": "bl0ck",
+      "primary_category": "symmetric",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 33,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\bl0ck.py"
+    },
+    {
+      "id": "nssctf3rd/MT-N.py",
+      "competition": "nssctf3rd",
+      "name": "MT-N",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctf3rd\\MT-N.py"
+    },
+    {
+      "id": "nssctf3rd/MT-SS.py",
+      "competition": "nssctf3rd",
+      "name": "MT-SS",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctf3rd\\MT-SS.py"
+    },
+    {
+      "id": "nssctfround19/Decision.py",
+      "competition": "nssctfround19",
+      "name": "Decision",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround19\\Decision.py"
+    },
+    {
+      "id": "nssctfround11/ez_enc.txt",
+      "competition": "nssctfround11",
+      "name": "ez_enc",
+      "primary_category": "other",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 31,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\ez_enc.txt"
+    },
+    {
+      "id": "nssctfround16/break.txt",
+      "competition": "nssctfround16",
+      "name": "break",
+      "primary_category": "other",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 31,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround16\\break.txt"
+    },
+    {
+      "id": "nssctfround17/level 3.py",
+      "competition": "nssctfround17",
+      "name": "level 3",
+      "primary_category": "other",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 31,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround17\\level 3.py"
+    },
+    {
+      "id": "NewStarCTF2023/不止一个pi.py",
+      "competition": "NewStarCTF2023",
+      "name": "不止一个pi",
+      "primary_category": "other",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 28,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\不止一个pi.py"
+    },
+    {
+      "id": "NewStarCTF2023/滴啤.py",
+      "competition": "NewStarCTF2023",
+      "name": "滴啤",
+      "primary_category": "other",
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 28,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\滴啤.py"
+    },
+    {
+      "id": "nssctfround18/年画.py",
+      "competition": "nssctfround18",
+      "name": "年画",
+      "primary_category": "symmetric",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 26,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround18\\年画.py"
+    },
+    {
+      "id": "NewStarCTF2023/RSA Variation II.py",
+      "competition": "NewStarCTF2023",
+      "name": "RSA Variation II",
+      "primary_category": "rsa",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\RSA Variation II.py"
+    },
+    {
+      "id": "NewStarCTF2023/Rabin's RSA.py",
+      "competition": "NewStarCTF2023",
+      "name": "Rabin's RSA",
+      "primary_category": "rsa",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\Rabin's RSA.py"
+    },
+    {
+      "id": "NewStarCTF2023/Rotate Xor.py",
+      "competition": "NewStarCTF2023",
+      "name": "Rotate Xor",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\Rotate Xor.py"
+    },
+    {
+      "id": "NewStarCTF2023/Smart.py",
+      "competition": "NewStarCTF2023",
+      "name": "Smart",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\Smart.py"
+    },
+    {
+      "id": "NewStarCTF2023/knapsack.py",
+      "competition": "NewStarCTF2023",
+      "name": "knapsack",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\knapsack.py"
+    },
+    {
+      "id": "NewStarCTF2023/signin.py",
+      "competition": "NewStarCTF2023",
+      "name": "signin",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\signin.py"
+    },
+    {
+      "id": "QWB2024offline/f2ke.py",
+      "competition": "QWB2024offline",
+      "name": "f2ke",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "readiness": "interactive",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\f2ke.py"
+    },
+    {
+      "id": "ciscn2024/fffffhash.py",
+      "competition": "ciscn2024",
+      "name": "fffffhash",
+      "primary_category": "lattice",
+      "source_role": "solver_reference",
+      "readiness": "interactive",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\fffffhash.py"
+    },
+    {
+      "id": "nssctf3rd/3rdRSA.py",
+      "competition": "nssctf3rd",
+      "name": "3rdRSA",
+      "primary_category": "rsa",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctf3rd\\3rdRSA.py"
+    },
+    {
+      "id": "nssctfround11/MyGame.py",
+      "competition": "nssctfround11",
+      "name": "MyGame",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "readiness": "interactive",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\MyGame.py"
+    },
+    {
+      "id": "nssctfround11/ez_fac.py",
+      "competition": "nssctfround11",
+      "name": "ez_fac",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\ez_fac.py"
+    },
+    {
+      "id": "nssctfround18/New Year Ring1.sage",
+      "competition": "nssctfround18",
+      "name": "New Year Ring1",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround18\\New Year Ring1.sage"
+    },
+    {
+      "id": "nssctfround18/New Year Ring2.sage",
+      "competition": "nssctfround18",
+      "name": "New Year Ring2",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround18\\New Year Ring2.sage"
+    },
+    {
+      "id": "nssctfround18/New Year Ring3.sage",
+      "competition": "nssctfround18",
+      "name": "New Year Ring3",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround18\\New Year Ring3.sage"
+    },
+    {
+      "id": "nssctfround19/Neighbors.sage",
+      "competition": "nssctfround19",
+      "name": "Neighbors",
+      "primary_category": "rsa",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround19\\Neighbors.sage"
+    },
+    {
+      "id": "西湖论剑2025/New Year Ring4.sage",
+      "competition": "西湖论剑2025",
+      "name": "New Year Ring4",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\西湖论剑2025\\New Year Ring4.sage"
+    },
+    {
+      "id": "WDB2022/crypto162_davidhomework.py",
+      "competition": "WDB2022",
+      "name": "crypto162_davidhomework",
+      "primary_category": "hash_oracle",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 23,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\WDB2022\\crypto162_davidhomework.py"
+    },
+    {
+      "id": "NewStarCTF2023/babyNTRU.py",
+      "competition": "NewStarCTF2023",
+      "name": "babyNTRU",
+      "primary_category": "lattice",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 22,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\babyNTRU.py"
+    },
+    {
+      "id": "NewStarCTF2023/partial decrypt.py",
+      "competition": "NewStarCTF2023",
+      "name": "partial decrypt",
+      "primary_category": "modular_eq",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 22,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\partial decrypt.py"
+    },
+    {
+      "id": "ciscn2024/lwewl.sage",
+      "competition": "ciscn2024",
+      "name": "lwewl",
+      "primary_category": "lattice",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 22,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\lwewl.sage"
+    },
+    {
+      "id": "NewStarCTF2023/babyrandom.py",
+      "competition": "NewStarCTF2023",
+      "name": "babyrandom",
+      "primary_category": "prng",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 20,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\babyrandom.py"
+    },
+    {
+      "id": "NewStarCTF2023/broadcast.py",
+      "competition": "NewStarCTF2023",
+      "name": "broadcast",
+      "primary_category": "rsa",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 20,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\broadcast.py"
+    },
+    {
+      "id": "NewStarCTF2023/eazy_crt.py",
+      "competition": "NewStarCTF2023",
+      "name": "eazy_crt",
+      "primary_category": "hash_oracle",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 20,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\eazy_crt.py"
+    },
+    {
+      "id": "nssctfround11/MyMessage.py",
+      "competition": "nssctfround11",
+      "name": "MyMessage",
+      "primary_category": "hash_oracle",
+      "source_role": "interactive_service",
+      "readiness": "interactive",
+      "priority_score": 20,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\MyMessage.py"
+    },
+    {
+      "id": "nssctfround11/ez_signin.py",
+      "competition": "nssctfround11",
+      "name": "ez_signin",
+      "primary_category": "hash_oracle",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 20,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\ez_signin.py"
+    },
+    {
+      "id": "nssctfround19/3DES.py",
+      "competition": "nssctfround19",
+      "name": "3DES",
+      "primary_category": "symmetric",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 18,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround19\\3DES.py"
+    },
+    {
+      "id": "NewStarCTF2023/School of CRC32.py",
+      "competition": "NewStarCTF2023",
+      "name": "School of CRC32",
+      "primary_category": "hash_oracle",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 15,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\School of CRC32.py"
+    },
+    {
+      "id": "QWB2024offline/Signin.py",
+      "competition": "QWB2024offline",
+      "name": "Signin",
+      "primary_category": "hash_oracle",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 15,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\Signin.py"
+    },
+    {
+      "id": "NewStarCTF2023/Door.py",
+      "competition": "NewStarCTF2023",
+      "name": "Door",
+      "primary_category": "symmetric",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 13,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\Door.py"
+    },
+    {
+      "id": "NewStarCTF2023/小明的密码题.py",
+      "competition": "NewStarCTF2023",
+      "name": "小明的密码题",
+      "primary_category": "other",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 13,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\小明的密码题.py"
+    },
+    {
+      "id": "nssctfround17/Level 1.py",
+      "competition": "nssctfround17",
+      "name": "Level 1",
+      "primary_category": "other",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 13,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround17\\Level 1.py"
+    },
+    {
+      "id": "nssctfround17/level 2.py",
+      "competition": "nssctfround17",
+      "name": "level 2",
+      "primary_category": "other",
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 13,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround17\\level 2.py"
+    }
+  ],
+  "template_seed_queue": [
+    {
+      "id": "nssctfround15/EzRSA.py",
+      "competition": "nssctfround15",
+      "name": "EzRSA",
+      "primary_category": "rsa",
+      "source_role": "solver_reference",
+      "priority_score": 73,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround15\\EzRSA.py"
+    },
+    {
+      "id": "NewStarCTF2024/不用谢喵.py",
+      "competition": "NewStarCTF2024",
+      "name": "不用谢喵",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\不用谢喵.py"
+    },
+    {
+      "id": "QWB2024offline/fak1.sage",
+      "competition": "QWB2024offline",
+      "name": "fak1",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\fak1.sage"
+    },
+    {
+      "id": "WDB2022/WDB2024offline.py",
+      "competition": "WDB2022",
+      "name": "WDB2024offline",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "priority_score": 70,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\WDB2022\\WDB2024offline.py"
+    },
+    {
+      "id": "NewStarCTF2022/keyExchange.py",
+      "competition": "NewStarCTF2022",
+      "name": "keyExchange",
+      "primary_category": "hash_oracle",
+      "source_role": "solver_reference",
+      "priority_score": 68,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\keyExchange.py"
+    },
+    {
+      "id": "NewStarCTF2022/flip-flop.py",
+      "competition": "NewStarCTF2022",
+      "name": "flip-flop",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "priority_score": 40,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\flip-flop.py"
+    },
+    {
+      "id": "QWB2024offline/f2ke.py",
+      "competition": "QWB2024offline",
+      "name": "f2ke",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\f2ke.py"
+    },
+    {
+      "id": "ciscn2024/fffffhash.py",
+      "competition": "ciscn2024",
+      "name": "fffffhash",
+      "primary_category": "lattice",
+      "source_role": "solver_reference",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\fffffhash.py"
+    },
+    {
+      "id": "nssctfround11/MyGame.py",
+      "competition": "nssctfround11",
+      "name": "MyGame",
+      "primary_category": "prng",
+      "source_role": "solver_reference",
+      "priority_score": 25,
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\MyGame.py"
+    }
+  ],
+  "entries": [
+    {
+      "id": "ciscn2024/babypqc.py",
+      "competition": "ciscn2024",
+      "name": "babypqc",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\babypqc.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 1,
+        "symmetric": 0
+      },
+      "source_role": "generator",
+      "readiness": "generator_with_artifact",
+      "priority_score": 68,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 160
+      }
+    },
+    {
+      "id": "ciscn2024/fffffhash.py",
+      "competition": "ciscn2024",
+      "name": "fffffhash",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\fffffhash.py",
+      "extension": ".py",
+      "primary_category": "lattice",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 1,
+        "symmetric": 0
+      },
+      "source_role": "solver_reference",
+      "readiness": "interactive",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": true,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 22
+      }
+    },
+    {
+      "id": "ciscn2024/lwewl.sage",
+      "competition": "ciscn2024",
+      "name": "lwewl",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\lwewl.sage",
+      "extension": ".sage",
+      "primary_category": "lattice",
+      "category_scores": {
+        "rsa": 1,
+        "prng": 1,
+        "lattice": 2,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 22,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 80
+      }
+    },
+    {
+      "id": "ciscn2024/rasnd.py",
+      "competition": "ciscn2024",
+      "name": "rasnd",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\ciscn2024\\rasnd.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 41
+      }
+    },
+    {
+      "id": "NewStarCTF2022/flip-flop.py",
+      "competition": "NewStarCTF2022",
+      "name": "flip-flop",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\flip-flop.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 1
+      },
+      "source_role": "solver_reference",
+      "readiness": "manual_review",
+      "priority_score": 40,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 14
+      }
+    },
+    {
+      "id": "NewStarCTF2022/keyExchange.py",
+      "competition": "NewStarCTF2022",
+      "name": "keyExchange",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\keyExchange.py",
+      "extension": ".py",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 2,
+        "symmetric": 1
+      },
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 68,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 30
+      }
+    },
+    {
+      "id": "NewStarCTF2022/One Time Pad.py",
+      "competition": "NewStarCTF2022",
+      "name": "One Time Pad",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\One Time Pad.py",
+      "extension": ".py",
+      "primary_category": "symmetric",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 1
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 36,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 106
+      }
+    },
+    {
+      "id": "NewStarCTF2022/Prof. Shamir's Secret.py",
+      "competition": "NewStarCTF2022",
+      "name": "Prof. Shamir's Secret",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2022\\Prof. Shamir's Secret.py",
+      "extension": ".py",
+      "primary_category": "modular_eq",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 2,
+        "hash_oracle": 1,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 40,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 32
+      }
+    },
+    {
+      "id": "NewStarCTF2023/babyNTRU.py",
+      "competition": "NewStarCTF2023",
+      "name": "babyNTRU",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\babyNTRU.py",
+      "extension": ".py",
+      "primary_category": "lattice",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 22,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 16
+      }
+    },
+    {
+      "id": "NewStarCTF2023/babyrandom.py",
+      "competition": "NewStarCTF2023",
+      "name": "babyrandom",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\babyrandom.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 2,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 20,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": true,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 43
+      }
+    },
+    {
+      "id": "NewStarCTF2023/broadcast.py",
+      "competition": "NewStarCTF2023",
+      "name": "broadcast",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\broadcast.py",
+      "extension": ".py",
+      "primary_category": "rsa",
+      "category_scores": {
+        "rsa": 2,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 20,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": true,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 35
+      }
+    },
+    {
+      "id": "NewStarCTF2023/Door.py",
+      "competition": "NewStarCTF2023",
+      "name": "Door",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\Door.py",
+      "extension": ".py",
+      "primary_category": "symmetric",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 2
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 13,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": true,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 68
+      }
+    },
+    {
+      "id": "NewStarCTF2023/eazy_crt.py",
+      "competition": "NewStarCTF2023",
+      "name": "eazy_crt",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\eazy_crt.py",
+      "extension": ".py",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 1,
+        "hash_oracle": 2,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 20,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 33
+      }
+    },
+    {
+      "id": "NewStarCTF2023/error.py",
+      "competition": "NewStarCTF2023",
+      "name": "error",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\error.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 30
+      }
+    },
+    {
+      "id": "NewStarCTF2023/halfcandecode.py",
+      "competition": "NewStarCTF2023",
+      "name": "halfcandecode",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\halfcandecode.py",
+      "extension": ".py",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 2,
+        "symmetric": 0
+      },
+      "source_role": "generator",
+      "readiness": "generator_with_artifact",
+      "priority_score": 63,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 23
+      }
+    },
+    {
+      "id": "NewStarCTF2023/knapsack.py",
+      "competition": "NewStarCTF2023",
+      "name": "knapsack",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\knapsack.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 1,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 28
+      }
+    },
+    {
+      "id": "NewStarCTF2023/last_signin.py",
+      "competition": "NewStarCTF2023",
+      "name": "last_signin",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\last_signin.py",
+      "extension": ".py",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 1,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 65,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 19
+      }
+    },
+    {
+      "id": "NewStarCTF2023/partial decrypt.py",
+      "competition": "NewStarCTF2023",
+      "name": "partial decrypt",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\partial decrypt.py",
+      "extension": ".py",
+      "primary_category": "modular_eq",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 1,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 22,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 24
+      }
+    },
+    {
+      "id": "NewStarCTF2023/Rabin's RSA.py",
+      "competition": "NewStarCTF2023",
+      "name": "Rabin's RSA",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\Rabin's RSA.py",
+      "extension": ".py",
+      "primary_category": "rsa",
+      "category_scores": {
+        "rsa": 2,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 19
+      }
+    },
+    {
+      "id": "NewStarCTF2023/Rotate Xor.py",
+      "competition": "NewStarCTF2023",
+      "name": "Rotate Xor",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\Rotate Xor.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 1
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 23
+      }
+    },
+    {
+      "id": "NewStarCTF2023/RSA Variation II.py",
+      "competition": "NewStarCTF2023",
+      "name": "RSA Variation II",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\RSA Variation II.py",
+      "extension": ".py",
+      "primary_category": "rsa",
+      "category_scores": {
+        "rsa": 1,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 18
+      }
+    },
+    {
+      "id": "NewStarCTF2023/School of CRC32.py",
+      "competition": "NewStarCTF2023",
+      "name": "School of CRC32",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\School of CRC32.py",
+      "extension": ".py",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 1,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 15,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": true,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 29
+      }
+    },
+    {
+      "id": "NewStarCTF2023/signin.py",
+      "competition": "NewStarCTF2023",
+      "name": "signin",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\signin.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 1,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 23
+      }
+    },
+    {
+      "id": "NewStarCTF2023/Smart.py",
+      "competition": "NewStarCTF2023",
+      "name": "Smart",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\Smart.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 20
+      }
+    },
+    {
+      "id": "NewStarCTF2023/不止一个pi.py",
+      "competition": "NewStarCTF2023",
+      "name": "不止一个pi",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\不止一个pi.py",
+      "extension": ".py",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 28,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 14
+      }
+    },
+    {
+      "id": "NewStarCTF2023/小明的密码题.py",
+      "competition": "NewStarCTF2023",
+      "name": "小明的密码题",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\小明的密码题.py",
+      "extension": ".py",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 13,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 30
+      }
+    },
+    {
+      "id": "NewStarCTF2023/滴啤.py",
+      "competition": "NewStarCTF2023",
+      "name": "滴啤",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2023\\滴啤.py",
+      "extension": ".py",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 28,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 18
+      }
+    },
+    {
+      "id": "NewStarCTF2024/Since you konw something.py",
+      "competition": "NewStarCTF2024",
+      "name": "Since you konw something",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\Since you konw something.py",
+      "extension": ".py",
+      "primary_category": "symmetric",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 1
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 66,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 13
+      }
+    },
+    {
+      "id": "NewStarCTF2024/不用谢喵.py",
+      "competition": "NewStarCTF2024",
+      "name": "不用谢喵",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\不用谢喵.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 1
+      },
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 25
+      }
+    },
+    {
+      "id": "NewStarCTF2024/茶里茶气.py",
+      "competition": "NewStarCTF2024",
+      "name": "茶里茶气",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\茶里茶气.py",
+      "extension": ".py",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 61,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 17
+      }
+    },
+    {
+      "id": "NewStarCTF2024/这是几次方？ 疑惑.py",
+      "competition": "NewStarCTF2024",
+      "name": "这是几次方？ 疑惑",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\NewStarCTF2024\\这是几次方？ 疑惑.py",
+      "extension": ".py",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 58,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 17
+      }
+    },
+    {
+      "id": "nssctf3rd/3rdRSA.py",
+      "competition": "nssctf3rd",
+      "name": "3rdRSA",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctf3rd\\3rdRSA.py",
+      "extension": ".py",
+      "primary_category": "rsa",
+      "category_scores": {
+        "rsa": 1,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 1
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 33
+      }
+    },
+    {
+      "id": "nssctf3rd/MT-N.py",
+      "competition": "nssctf3rd",
+      "name": "MT-N",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctf3rd\\MT-N.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 2,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 17
+      }
+    },
+    {
+      "id": "nssctf3rd/MT-SS.py",
+      "competition": "nssctf3rd",
+      "name": "MT-SS",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctf3rd\\MT-SS.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 2,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 17
+      }
+    },
+    {
+      "id": "nssctfround11/ez_enc.txt",
+      "competition": "nssctfround11",
+      "name": "ez_enc",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\ez_enc.txt",
+      "extension": ".txt",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 31,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 1
+      }
+    },
+    {
+      "id": "nssctfround11/ez_fac.py",
+      "competition": "nssctfround11",
+      "name": "ez_fac",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\ez_fac.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 20
+      }
+    },
+    {
+      "id": "nssctfround11/ez_signin.py",
+      "competition": "nssctfround11",
+      "name": "ez_signin",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\ez_signin.py",
+      "extension": ".py",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 1,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 20,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 19
+      }
+    },
+    {
+      "id": "nssctfround11/MyGame.py",
+      "competition": "nssctfround11",
+      "name": "MyGame",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\MyGame.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "solver_reference",
+      "readiness": "interactive",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": true,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 47
+      }
+    },
+    {
+      "id": "nssctfround11/MyMessage.py",
+      "competition": "nssctfround11",
+      "name": "MyMessage",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\MyMessage.py",
+      "extension": ".py",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 1,
+        "symmetric": 0
+      },
+      "source_role": "interactive_service",
+      "readiness": "interactive",
+      "priority_score": 20,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": true,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 21
+      }
+    },
+    {
+      "id": "nssctfround11/NTR.py",
+      "competition": "nssctfround11",
+      "name": "NTR",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround11\\NTR.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "generator",
+      "readiness": "generator_with_artifact",
+      "priority_score": 68,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 30
+      }
+    },
+    {
+      "id": "nssctfround15/EzRSA.py",
+      "competition": "nssctfround15",
+      "name": "EzRSA",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround15\\EzRSA.py",
+      "extension": ".py",
+      "primary_category": "rsa",
+      "category_scores": {
+        "rsa": 1,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 73,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 17
+      }
+    },
+    {
+      "id": "nssctfround15/LatticeLCG.py",
+      "competition": "nssctfround15",
+      "name": "LatticeLCG",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround15\\LatticeLCG.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 2,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 44
+      }
+    },
+    {
+      "id": "nssctfround16/break.txt",
+      "competition": "nssctfround16",
+      "name": "break",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround16\\break.txt",
+      "extension": ".txt",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 31,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 1
+      }
+    },
+    {
+      "id": "nssctfround16/pr.py",
+      "competition": "nssctfround16",
+      "name": "pr",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround16\\pr.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 34
+      }
+    },
+    {
+      "id": "nssctfround17/Level 1.py",
+      "competition": "nssctfround17",
+      "name": "Level 1",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround17\\Level 1.py",
+      "extension": ".py",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 13,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 21
+      }
+    },
+    {
+      "id": "nssctfround17/level 2.py",
+      "competition": "nssctfround17",
+      "name": "level 2",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround17\\level 2.py",
+      "extension": ".py",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 13,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 17
+      }
+    },
+    {
+      "id": "nssctfround17/level 3.py",
+      "competition": "nssctfround17",
+      "name": "level 3",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround17\\level 3.py",
+      "extension": ".py",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 31,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 13
+      }
+    },
+    {
+      "id": "nssctfround18/New Year Ring1.sage",
+      "competition": "nssctfround18",
+      "name": "New Year Ring1",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround18\\New Year Ring1.sage",
+      "extension": ".sage",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 25
+      }
+    },
+    {
+      "id": "nssctfround18/New Year Ring2.sage",
+      "competition": "nssctfround18",
+      "name": "New Year Ring2",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround18\\New Year Ring2.sage",
+      "extension": ".sage",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 25
+      }
+    },
+    {
+      "id": "nssctfround18/New Year Ring3.sage",
+      "competition": "nssctfround18",
+      "name": "New Year Ring3",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround18\\New Year Ring3.sage",
+      "extension": ".sage",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 28
+      }
+    },
+    {
+      "id": "nssctfround18/年画.py",
+      "competition": "nssctfround18",
+      "name": "年画",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround18\\年画.py",
+      "extension": ".py",
+      "primary_category": "symmetric",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 3
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 26,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": true,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 117
+      }
+    },
+    {
+      "id": "nssctfround19/3DES.py",
+      "competition": "nssctfround19",
+      "name": "3DES",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround19\\3DES.py",
+      "extension": ".py",
+      "primary_category": "symmetric",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 2,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 3
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 18,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 43
+      }
+    },
+    {
+      "id": "nssctfround19/Decision.py",
+      "competition": "nssctfround19",
+      "name": "Decision",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround19\\Decision.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": true,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 46
+      }
+    },
+    {
+      "id": "nssctfround19/Neighbors.sage",
+      "competition": "nssctfround19",
+      "name": "Neighbors",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\nssctfround19\\Neighbors.sage",
+      "extension": ".sage",
+      "primary_category": "rsa",
+      "category_scores": {
+        "rsa": 1,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 59
+      }
+    },
+    {
+      "id": "QWB2022/Factor.py",
+      "competition": "QWB2022",
+      "name": "Factor",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2022\\Factor.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 40,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 106
+      }
+    },
+    {
+      "id": "QWB2022/myJWT.java",
+      "competition": "QWB2022",
+      "name": "myJWT",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2022\\myJWT.java",
+      "extension": ".java",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 3,
+        "symmetric": 1
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 68,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 142
+      }
+    },
+    {
+      "id": "QWB2023/discrete_log.py",
+      "competition": "QWB2023",
+      "name": "discrete_log",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2023\\discrete_log.py",
+      "extension": ".py",
+      "primary_category": "modular_eq",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 1,
+        "hash_oracle": 0,
+        "symmetric": 1
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 78,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 21
+      }
+    },
+    {
+      "id": "QWB2023/guess_game.py",
+      "competition": "QWB2023",
+      "name": "guess_game",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2023\\guess_game.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 2,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "generator",
+      "readiness": "interactive",
+      "priority_score": 33,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": true,
+        "uses_input": true,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 85
+      }
+    },
+    {
+      "id": "QWB2023/not_only_rsa.py",
+      "competition": "QWB2023",
+      "name": "not_only_rsa",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2023\\not_only_rsa.py",
+      "extension": ".py",
+      "primary_category": "rsa",
+      "category_scores": {
+        "rsa": 1,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 33,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": true,
+        "writes_output_file": true,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 17
+      }
+    },
+    {
+      "id": "QWB2024offline/b1ock.py",
+      "competition": "QWB2024offline",
+      "name": "b1ock",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\b1ock.py",
+      "extension": ".py",
+      "primary_category": "symmetric",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 2,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 3
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 33,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 234
+      }
+    },
+    {
+      "id": "QWB2024offline/bl0ck.py",
+      "competition": "QWB2024offline",
+      "name": "bl0ck",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\bl0ck.py",
+      "extension": ".py",
+      "primary_category": "symmetric",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 1,
+        "symmetric": 4
+      },
+      "source_role": "unknown",
+      "readiness": "manual_review",
+      "priority_score": 33,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 232
+      }
+    },
+    {
+      "id": "QWB2024offline/f2ke.py",
+      "competition": "QWB2024offline",
+      "name": "f2ke",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\f2ke.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 1,
+        "symmetric": 0
+      },
+      "source_role": "solver_reference",
+      "readiness": "interactive",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": true,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 52
+      }
+    },
+    {
+      "id": "QWB2024offline/fak1.sage",
+      "competition": "QWB2024offline",
+      "name": "fak1",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\fak1.sage",
+      "extension": ".sage",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 63
+      }
+    },
+    {
+      "id": "QWB2024offline/shopping.py",
+      "competition": "QWB2024offline",
+      "name": "shopping",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\shopping.py",
+      "extension": ".py",
+      "primary_category": "other",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "empty",
+      "priority_score": 11,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": true,
+        "line_count": 0
+      }
+    },
+    {
+      "id": "QWB2024offline/Signin.py",
+      "competition": "QWB2024offline",
+      "name": "Signin",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\QWB2024offline\\Signin.py",
+      "extension": ".py",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 3,
+        "symmetric": 0
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 15,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": true,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 104
+      }
+    },
+    {
+      "id": "WDB2022/crypto162_davidhomework.py",
+      "competition": "WDB2022",
+      "name": "crypto162_davidhomework",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\WDB2022\\crypto162_davidhomework.py",
+      "extension": ".py",
+      "primary_category": "hash_oracle",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 0,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 3,
+        "symmetric": 1
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 23,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": false,
+        "is_empty": false,
+        "line_count": 29
+      }
+    },
+    {
+      "id": "WDB2022/crypto405.py",
+      "competition": "WDB2022",
+      "name": "crypto405",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\WDB2022\\crypto405.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "unknown",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 13
+      }
+    },
+    {
+      "id": "WDB2022/WDB2024offline.py",
+      "competition": "WDB2022",
+      "name": "WDB2024offline",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\WDB2022\\WDB2024offline.py",
+      "extension": ".py",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 1,
+        "lattice": 0,
+        "modular_eq": 0,
+        "hash_oracle": 0,
+        "symmetric": 0
+      },
+      "source_role": "solver_reference",
+      "readiness": "self_contained",
+      "priority_score": 70,
+      "metrics": {
+        "imports_secret": false,
+        "has_embedded_flag": true,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 48
+      }
+    },
+    {
+      "id": "西湖论剑2025/New Year Ring4.sage",
+      "competition": "西湖论剑2025",
+      "name": "New Year Ring4",
+      "source_path": "C:\\Users\\LiErJ\\Desktop\\crypto_agent\\ctfcrypto国内_small\\西湖论剑2025\\New Year Ring4.sage",
+      "extension": ".sage",
+      "primary_category": "prng",
+      "category_scores": {
+        "rsa": 0,
+        "prng": 2,
+        "lattice": 1,
+        "modular_eq": 0,
+        "hash_oracle": 2,
+        "symmetric": 1
+      },
+      "source_role": "challenge_source",
+      "readiness": "needs_secret_stub",
+      "priority_score": 25,
+      "metrics": {
+        "imports_secret": true,
+        "has_embedded_flag": false,
+        "writes_output_file": false,
+        "uses_input": false,
+        "uses_randomness": true,
+        "is_empty": false,
+        "line_count": 20
+      }
+    }
+  ]
+}

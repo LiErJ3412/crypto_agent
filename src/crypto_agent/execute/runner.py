@@ -9,7 +9,7 @@ from pathlib import Path
 from crypto_agent.models import Challenge, ExecutionResult
 
 
-FLAG_PATTERN = re.compile(r"flag\{[^}\n]+\}")
+FLAG_PATTERN = re.compile(r"[A-Za-z0-9_]+\{[^}\n]+\}")
 
 
 def execute_solver(challenge: Challenge, timeout_seconds: int) -> ExecutionResult:
